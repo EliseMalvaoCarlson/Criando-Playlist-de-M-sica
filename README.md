@@ -1,7 +1,3 @@
-Claro, Elise! Aqui está um exemplo de conteúdo para o seu `README.md`, ideal para postar no GitHub e explicar o exercício de criação de playlist com Python:
-
----
-
 # 🎶 Criando Playlist de Música com Python
 
 Este projeto foi desenvolvido como parte de um exercício de lógica de programação em Python. O objetivo é praticar o uso de listas, condições e manipulação de dados simulando a criação de uma playlist musical.
@@ -59,7 +55,6 @@ print(musicas_favoritas[-1]) # Última
 - Acessar elementos por índice.
 - Organizar e documentar um projeto simples no GitHub.
 
----
 
 Se quiser, posso te ajudar a formatar esse conteúdo diretamente no GitHub ou criar uma versão traduzida para inglês. Quer deixar o projeto mais interativo com entrada do usuário ou interface gráfica? Posso te ajudar com isso também!
 
